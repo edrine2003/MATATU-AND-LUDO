@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b0f1a"/>
+  <rect x="40" y="40" width="432" height="432" rx="72" fill="#111827"/>
+  <text x="256" y="230" font-size="140" text-anchor="middle" fill="#f59e0b" font-family="serif">🎮</text>
+  <text x="256" y="340" font-size="52" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-weight="800" letter-spacing="-1">PlayZone</text>
+  <text x="256" y="385" font-size="28" text-anchor="middle" fill="#94a3b8" font-family="sans-serif">Uganda</text>
+</svg>

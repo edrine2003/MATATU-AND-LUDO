@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#0b0f1a"/>
+  <rect x="16" y="16" width="160" height="160" rx="28" fill="#111827"/>
+  <!-- Gold card -->
+  <rect x="38" y="52" width="52" height="72" rx="8" fill="#f59e0b"/>
+  <text x="64" y="97" font-size="28" text-anchor="middle" fill="#0b0f1a" font-family="serif" font-weight="bold">🃏</text>
+  <!-- Green dice -->
+  <rect x="102" y="52" width="52" height="72" rx="8" fill="#10b981"/>
+  <text x="128" y="97" font-size="28" text-anchor="middle" fill="#fff" font-family="serif">⚄</text>
+  <!-- Name -->
+  <text x="96" y="148" font-size="18" text-anchor="middle" fill="#f59e0b" font-family="sans-serif" font-weight="bold">PlayZone</text>
+</svg>
